@@ -108,10 +108,10 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Fix para inputs de data/hora em dark mode */
+/* Fix para inputs de data/hora */
 input[type="date"],
 input[type="time"] {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 /* Prevent text selection on buttons */

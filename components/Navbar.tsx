@@ -132,7 +132,7 @@ export default function Navbar({ cartItemsCount, onCartClick }: NavbarProps) {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
             transition={{ type: 'spring', damping: 30, stiffness: 300 }}
-            className="fixed top-20 right-0 bottom-0 w-64 bg-evoe-primary backdrop-blur-xl z-40 md:hidden shadow-2xl"
+            className="fixed top-20 right-0 bottom-0 w-64 backdrop-blur-2xl bg-evoe-dark/75 border-l border-white/10 z-40 md:hidden shadow-2xl"
           >
             <div className="flex flex-col p-6 gap-4">
               {navItems.map((item, index) => (

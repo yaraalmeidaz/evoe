@@ -66,7 +66,7 @@ export default function ReservationSection() {
 
           {/* Layout Split: Foto + Formulário */}
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
-            {/* Foto do Ambiente - Escondida em mobile, 3 colunas no desktop */}
+            {/* Foto do Ambiente */}
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -92,20 +92,20 @@ export default function ReservationSection() {
               </div>
             </motion.div>
 
-            {/* Card com Formulário - 2 colunas no desktop */}
+            {/* Card com Formulário — glassmorphism cobre */}
             <motion.div
               initial={{ opacity: 0, x: 50 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="relative backdrop-blur-xl bg-white border border-evoe-accent/10 rounded-3xl p-6 md:p-10 shadow-xl lg:col-span-2"
+              className="relative backdrop-blur-xl bg-evoe-accent/10 border border-evoe-accent/30 rounded-3xl p-6 md:p-10 shadow-xl lg:col-span-2"
             >
-              <div className="absolute inset-0 bg-gradient-to-br from-evoe-accent/5 to-transparent rounded-3xl" />
+              <div className="absolute inset-0 bg-gradient-to-br from-evoe-accent/8 to-transparent rounded-3xl pointer-events-none" />
 
               <div className="relative z-10">
                 {!isSubmitted ? (
                   <form onSubmit={handleSubmit} className="space-y-4">
-                    {/* Linha 1: Nome */}
+                    {/* Nome */}
                     <div className="relative">
                       <div className="absolute left-4 top-1/2 -translate-y-1/2 text-evoe-accent">
                         <User className="w-5 h-5" />
@@ -117,11 +117,11 @@ export default function ReservationSection() {
                         onChange={handleChange}
                         required
                         placeholder="Seu nome completo"
-                        className="w-full pl-12 pr-4 py-4 bg-evoe-light border border-evoe-accent/20 rounded-xl text-evoe-primary placeholder-evoe-secondary/50 focus:outline-none focus:ring-2 focus:ring-evoe-accent focus:border-evoe-accent transition-all"
+                        className="w-full pl-12 pr-4 py-4 backdrop-blur-sm bg-evoe-accent/[0.07] border border-evoe-accent/25 rounded-xl text-evoe-primary placeholder-evoe-secondary/50 focus:outline-none focus:ring-2 focus:ring-evoe-accent/40 focus:border-evoe-accent/50 transition-all"
                       />
                     </div>
 
-                    {/* Linha 2: Email */}
+                    {/* Email */}
                     <div className="relative">
                       <div className="absolute left-4 top-1/2 -translate-y-1/2 text-evoe-accent">
                         <Mail className="w-5 h-5" />
@@ -133,11 +133,11 @@ export default function ReservationSection() {
                         onChange={handleChange}
                         required
                         placeholder="Seu e-mail"
-                        className="w-full pl-12 pr-4 py-4 bg-evoe-light border border-evoe-accent/20 rounded-xl text-evoe-primary placeholder-evoe-secondary/50 focus:outline-none focus:ring-2 focus:ring-evoe-accent focus:border-evoe-accent transition-all"
+                        className="w-full pl-12 pr-4 py-4 backdrop-blur-sm bg-evoe-accent/[0.07] border border-evoe-accent/25 rounded-xl text-evoe-primary placeholder-evoe-secondary/50 focus:outline-none focus:ring-2 focus:ring-evoe-accent/40 focus:border-evoe-accent/50 transition-all"
                       />
                     </div>
 
-                    {/* Linha 3: Telefone */}
+                    {/* Telefone */}
                     <div className="relative">
                       <div className="absolute left-4 top-1/2 -translate-y-1/2 text-evoe-accent">
                         <Phone className="w-5 h-5" />
@@ -149,11 +149,11 @@ export default function ReservationSection() {
                         onChange={handleChange}
                         required
                         placeholder="Seu telefone"
-                        className="w-full pl-12 pr-4 py-4 bg-evoe-light border border-evoe-accent/20 rounded-xl text-evoe-primary placeholder-evoe-secondary/50 focus:outline-none focus:ring-2 focus:ring-evoe-accent focus:border-evoe-accent transition-all"
+                        className="w-full pl-12 pr-4 py-4 backdrop-blur-sm bg-evoe-accent/[0.07] border border-evoe-accent/25 rounded-xl text-evoe-primary placeholder-evoe-secondary/50 focus:outline-none focus:ring-2 focus:ring-evoe-accent/40 focus:border-evoe-accent/50 transition-all"
                       />
                     </div>
 
-                    {/* Linha 4: Data */}
+                    {/* Data */}
                     <div className="relative">
                       <div className="absolute left-4 top-1/2 -translate-y-1/2 text-evoe-accent">
                         <Calendar className="w-5 h-5" />
@@ -164,12 +164,11 @@ export default function ReservationSection() {
                         value={formData.date}
                         onChange={handleChange}
                         required
-                        placeholder="dd/mm/aaaa"
-                        className="w-full pl-12 pr-4 py-4 bg-evoe-light border border-evoe-accent/20 rounded-xl text-evoe-primary focus:outline-none focus:ring-2 focus:ring-evoe-accent focus:border-evoe-accent transition-all"
+                        className="w-full pl-12 pr-4 py-4 backdrop-blur-sm bg-evoe-accent/[0.07] border border-evoe-accent/25 rounded-xl text-evoe-primary focus:outline-none focus:ring-2 focus:ring-evoe-accent/40 focus:border-evoe-accent/50 transition-all"
                       />
                     </div>
 
-                    {/* Linha 5: Horário */}
+                    {/* Horário */}
                     <div className="relative">
                       <div className="absolute left-4 top-1/2 -translate-y-1/2 text-evoe-accent">
                         <Clock className="w-5 h-5" />
@@ -180,12 +179,11 @@ export default function ReservationSection() {
                         value={formData.time}
                         onChange={handleChange}
                         required
-                        placeholder="--:--"
-                        className="w-full pl-12 pr-4 py-4 bg-evoe-light border border-evoe-accent/20 rounded-xl text-evoe-primary focus:outline-none focus:ring-2 focus:ring-evoe-accent focus:border-evoe-accent transition-all"
+                        className="w-full pl-12 pr-4 py-4 backdrop-blur-sm bg-evoe-accent/[0.07] border border-evoe-accent/25 rounded-xl text-evoe-primary focus:outline-none focus:ring-2 focus:ring-evoe-accent/40 focus:border-evoe-accent/50 transition-all"
                       />
                     </div>
 
-                    {/* Linha 6: Pessoas */}
+                    {/* Pessoas */}
                     <div className="relative">
                       <div className="absolute left-4 top-1/2 -translate-y-1/2 text-evoe-accent">
                         <Users className="w-5 h-5" />
@@ -195,10 +193,10 @@ export default function ReservationSection() {
                         value={formData.guests}
                         onChange={handleChange}
                         required
-                        className="w-full pl-12 pr-4 py-4 bg-evoe-light border border-evoe-accent/20 rounded-xl text-evoe-primary focus:outline-none focus:ring-2 focus:ring-evoe-accent focus:border-evoe-accent transition-all appearance-none cursor-pointer"
+                        className="w-full pl-12 pr-4 py-4 backdrop-blur-sm bg-evoe-accent/[0.07] border border-evoe-accent/25 rounded-xl text-evoe-primary focus:outline-none focus:ring-2 focus:ring-evoe-accent/40 focus:border-evoe-accent/50 transition-all appearance-none cursor-pointer"
                       >
                         {[1, 2, 3, 4, 5, 6, 7, 8].map((num) => (
-                          <option key={num} value={num} className="bg-white">
+                          <option key={num} value={num} className="bg-evoe-light text-evoe-primary">
                             {num} {num === 1 ? 'pessoa' : 'pessoas'}
                           </option>
                         ))}

@@ -8,7 +8,6 @@ import HeroSection from '@/components/HeroSection';
 import EnvironmentSection from '@/components/EnvironmentSection';
 import YogaSection from '@/components/YogaSection';
 import MenuSection from '@/components/MenuSection';
-import VideoDivider from '@/components/VideoDivider';
 import CartModal from '@/components/CartModal';
 import ReservationSection from '@/components/ReservationSection';
 import Footer from '@/components/Footer';
@@ -91,7 +90,6 @@ export default function Home() {
             <EnvironmentSection />
             <YogaSection />
             <MenuSection onAddToCart={handleAddToCart} />
-            <VideoDivider />
             <ReservationSection />
             <Footer />
             <CartModal

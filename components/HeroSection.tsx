@@ -112,15 +112,14 @@ export default function HeroSection() {
           >
             <button
               onClick={scrollToMenu}
-              className="group relative px-10 py-4 bg-evoe-accent text-evoe-dark font-semibold tracking-wider uppercase rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-evoe-accent/50"
+              className="px-10 py-4 backdrop-blur-md bg-white/15 border border-white/40 text-white font-semibold tracking-wider uppercase rounded-full transition-all duration-300 hover:bg-white/25 hover:scale-105 hover:shadow-xl hover:shadow-black/20"
             >
-              <span className="relative z-10">Ver Cardápio</span>
-              <div className="absolute inset-0 bg-evoe-light transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300" />
+              Ver Cardápio
             </button>
 
             <button
               onClick={scrollToReservation}
-              className="group relative px-10 py-4 border-2 border-evoe-accent text-evoe-accent font-semibold tracking-wider uppercase rounded-full transition-all duration-300 hover:bg-evoe-accent hover:text-evoe-dark hover:scale-105"
+              className="px-10 py-4 backdrop-blur-md bg-white/10 border border-white/25 text-white/90 font-semibold tracking-wider uppercase rounded-full transition-all duration-300 hover:bg-white/20 hover:scale-105"
             >
               Reservar Mesa
             </button>

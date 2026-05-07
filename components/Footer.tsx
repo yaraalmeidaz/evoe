@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import { MapPin, Clock, Instagram, Heart } from 'lucide-react';
+import { MapPin, Clock, Instagram } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -74,7 +74,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-evoe-light/90 hover:text-evoe-accent transition-colors group"
               >
-                <div className="p-2 bg-evoe-accent/10 rounded-lg group-hover:bg-evoe-accent/20 transition-colors">
+                <div className="p-2 backdrop-blur-sm bg-white/10 rounded-lg group-hover:bg-white/15 transition-colors">
                   <Instagram className="w-5 h-5" />
                 </div>
                 <span className="text-sm">@evoecafe</span>
